@@ -1,10 +1,10 @@
 # Note (on 2016/05/15)
 
-Now I’m planning to move this public repositories from Bitbucket to GitHub.
+Now I’m planning to move this public repositories [from Bitbucket](https://bitbucket.org/akiko_pusu/redmine_issue_templates/wiki/Home) to GitHub.
 
-Master and Develop branch is opened here:
+Master and Develop branch are opened here:
 
-- Github site: https://github.com/akiko-pusu/redmine_issue_templates
+- Github: https://github.com/akiko-pusu/redmine_issue_templates
 
 Above repository is based on Git, so you can clone not only this repository via Mercurial but also clone via Git. Of course, I refer both site for a while, but this repository based on Mercurial will be closed or change as read only site.
 
