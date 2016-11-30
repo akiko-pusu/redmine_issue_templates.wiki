@@ -27,7 +27,9 @@ http://www.r-labs.org/projects/issue-template/wiki/About_en
 
 ## Build
 
-[![Build Status](https://drone.io/bitbucket.org/akiko_pusu/redmine_issue_templates/status.png)](https://drone.io/bitbucket.org/akiko_pusu/redmine_issue_templates/latest)
+- Build and test with wercker CI
+
+[![wercker status](https://app.wercker.com/status/1782a97bc897492cead97ebdbe298755/m/ "wercker status")](https://app.wercker.com/project/byKey/1782a97bc897492cead97ebdbe298755)
 
 ## For Japansese users
 
