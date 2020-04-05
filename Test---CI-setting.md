@@ -1,9 +1,11 @@
-Redmine Issue Templates plugin uses CircleCI for its automated testing. (As of June 24, 2019) 
+# CI setting
+
+Redmine Issue Templates plugin uses CircleCI for its automated testing. (As of June 24, 2019)
 You can see some related files under .circleci/ directory and script/ directory.
 
 To run the test locally with using the same Docker image on CircleCI, you can use these files.
 
-### Dockerfile
+## Dockerfile
 
 ```Dockerfile
 FROM circleci/ruby:2.6-browsers-legacy
@@ -40,7 +42,7 @@ development_mysql:\n\
 RUN gem update bundler
 RUN bundle install --without postgresql rmagick
 RUN bundle exec rake db:migrate
-``` 
+```
 
 ### docker-compose
 
