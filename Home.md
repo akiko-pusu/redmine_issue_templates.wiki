@@ -99,27 +99,7 @@ Administrators can make global templates from Administration menu, and associate
 
 !global-template.png!
 
-#### Known restrictions
-
-* Global templates can not be associated with each project from the project settings tab. (Now only Administrator do this work)
-* Global template is not defined as a default template.
-
-
-## Future planning / Feedback
-
-### Known issue
-
-* Template loads every time Status is changed. This problem is fixed if you use Redmine 3.2 or higher and Issue Template v0.1.2.
-** https://bitbucket.org/akiko_pusu/redmine_issue_templates/issue/36
-** Only happened in case using the default template.
-
-### Plannning
-
-* Template for note/journal. (Optional)
-* Custom fields support. (Maybe this is implemented another way, such as copy from base issue) 
-
-
-### Feedback
+## Feedback
 
 * Feedback would be appreciated. You can send from issue tracker on bitbucket or tracker on this project.
 * Translations, UI idea, CSS are also appreciated.
