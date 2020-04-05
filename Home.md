@@ -9,8 +9,6 @@ This is a plugin to generate and use issue templates, and its objective is to *s
 ## Download
 
 * "Github":https://github.com/akiko-pusu/redmine_issue_templates (https://github.com/akiko-pusu/redmine_issue_templates)
-* Build Status !https://drone.io/github.com/akiko-pusu/redmine_issue_templates/status.png! (drone.io)
-** https://drone.io/github.com/akiko-pusu/redmine_issue_templates
 
 ## Features
 
