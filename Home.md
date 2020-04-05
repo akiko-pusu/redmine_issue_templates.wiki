@@ -1,6 +1,6 @@
 # Issue Template plugin
 
-This is a plugin to generate and use issue templates, and its objective is to *support user's issue creation work. 
+This is a plugin to generate and use issue templates, and its objective is to **support user's issue creation work**. 
 
 ## Information page on Redmine.org
 
