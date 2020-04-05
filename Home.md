@@ -1,50 +1,14 @@
 # Issue Template plugin
 
-This is a plugin to generate and use issue templates, and its objective is to *support user's issue creation work*. 
+This is a plugin to generate and use issue templates, and its objective is to *support user's issue creation work. 
 
 ## Information page on Redmine.org
 
 * http://www.redmine.org/plugins/issue_templates
 
-## Download
+## Install / Uninstall
 
-* "Github":https://github.com/akiko-pusu/redmine_issue_templates (https://github.com/akiko-pusu/redmine_issue_templates)
-
-## Features
-
-* Since 0.0.8, supported global issue templates.
-** Now only Administrator can associate global templates with each project.
-* It works as project module.
-* Member who has "Manage Template" right can create issue templates *based on trackers*.
-** Also add help message for templates, because the way to use templates may be different between projects.
-* Member who has "Use Template" right can see the template and use them when creating a new issue.
-* Child project can use inherited templates from the parent project. (Since ver 0.0.6)
-
-## Plugin installation
-
-* Copy the plugin into the vendor/plugins directory
-* Migrate plugin: rake redmine:plugins:migrate RAILS_ENV=production
-* Start Redmine
-* Enable the module on the project setting page.
-
-## Uninstall plugin
-
-### Run rake task
-
-** rake redmine:plugins:migrate NAME=redmine_issue_templates VERSION=0
-
-The above rake task will remove the related records to redmine_issue_templates from schema_migration table.
-In addition to this, issue_templates and issue_template_settings tables will be also removed.
-
-### Manual uninstall
-
-In some situations, the rake task to uninstall may be failed. To uninstall the plugin manually, please remove these records and tables from your database.
-
-* Remove records from schema_migration table related to issue_templates.
-** DELETE FROM schema_migrations WHERE version LIKE '%redmine_issue_templates';
-
-* Drop issue_templates and issue_template settiongs.
-** DROP TABLE issue_templates; DROP TABLE issue_template_settings; DROP TABLE global_issue_templates;
+Please see **README.md**.
 
 ## Permission Settings (as Redmine Admin)
 
