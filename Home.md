@@ -12,7 +12,7 @@
     - [Use templates](#use-templates)
     - [Create/Edit templates](#createedit-templates)
     - [Manage project templates](#manage-project-templates)
-    - [Use parent's templates at the subproject](#use-parent's-templates-at-the-subproject)
+    - [Use parent's templates at the subproject](#use-parents-templates-at-the-subproject)
     - [Change Template order](#change-template-order)
     - [Default template setting](#default-template-setting)
     - [Global template setting](#global-template-setting)
