@@ -98,6 +98,24 @@ Here is a screenshot of custom template help message.
 
 ![Template help](img/template-help.png)
 
+### Use parent's templates at the subproject
+
+You can inherit templates from the parent project.
+
+1. Marked the template which is defined parent project  
+
+<img src="https://www.redmine.org/attachments/download/10179/inherit-templates.png" width="400">
+
+2. Check the ``Inherit templates`` flag on.
+
+- Enabled to use "Issue template" module at the subproject.
+- Go to the setting page for the above subproject's template setting.
+- Check ``Inherit templates`` flag on.
+
+<img src="https://www.redmine.org/attachments/download/11445/template-option.png" width="400">
+
+Then you can use templates which defined at the parent project.
+
 ### Change Template order
 
 In case a tracker has some related templates, you can reorder the template on the index page.
